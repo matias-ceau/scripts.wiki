@@ -1,0 +1,2 @@
+[README](https://github.com/matias-ceau/scripts/blob/9a26a4384d3bb6d7703d1f6843830b684c92ee47/README.md)
+[index](https://github.com/matias-ceau/scripts/blob/9a26a4384d3bb6d7703d1f6843830b684c92ee47/docs/index.md)
